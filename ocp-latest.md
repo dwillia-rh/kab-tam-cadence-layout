@@ -1,5 +1,5 @@
 ### OpenShift latest stable channel errata report
-Generated: 2026-11-03 10:17 UTC
+Generated: 2026-12-01 10:35 UTC
 - **4.22 (4.22.22)** — RHSA: [RHSA-2026:95347](https://access.redhat.com/errata/RHSA-2026:95347)
 - **4.21 (4.21.42)** — RHSA: [RHSA-2026:95409](https://access.redhat.com/errata/RHSA-2026:95409)
 - **4.20 (4.20.46)** — RHSA: [RHSA-2026:95380](https://access.redhat.com/errata/RHSA-2026:95380)
