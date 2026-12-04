@@ -2,7 +2,7 @@
 - None to report on today
 #### TAM availability 
 - David Williams is the TAM for Mastercard
-- David will be available throughout most of November and December 2026
+- David will be available until 23 December 2026
 
 #### What's new in Red Hat Openshift
 -  Red Hat Openshift 4.22
