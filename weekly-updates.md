@@ -1,5 +1,6 @@
 #### Proactive Notifications
-- None to report on today
+- A spreadsheet of images with CVEs flagged by PRISMA for the OCP Logging Operator has been passed to Red Hat.   The TAMs and Solution Architects will provide an opinion regarding mitigation strategies for the CVEs
+  
 #### TAM availability 
 - David Williams is the TAM for Mastercard
 - David will be available until 21st December 2026
